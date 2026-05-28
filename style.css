@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+ :root {
+    --cream: #F7F4EF;
+    --cream-dark: #EDE8E0;
+    --ink: #1C1917;
+    --ink-soft: #44403C;
+    --ink-muted: #78716C;
+    --gold: #C4933F;
+    --gold-light: #F5E6CC;
+    --gold-dark: #92600A;
+    --green: #2D6A4F;
+    --green-light: #D8F3DC;
+    --violet: #5B4397;
+    --violet-light: #EDE9F8;
+    --border: #E5DDD5;
+    --white: #FDFCFA;
+  }
+ 
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+ 
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+ 
+  /* ── STATUS BAR SPACER ── */
+  .status-bar { height: 48px; background: var(--ink); }
+ 
+  /* ── HERO ── */
+  .hero {
+    background: var(--ink);
+    padding: 0 24px 36px;
+    position: relative;
+    overflow: hidden;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+ 
+  /* Decorative circles */
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -60px;
+    width: 260px; height: 260px;
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: 20px; right: 40px;
+    width: 120px; height: 120px;
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .deco-ring {
+    position: absolute;
+    bottom: -40px; left: -60px;
+    width: 200px; height: 200px;
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+ 
+  /* Logo zone */
+  .logo-zone {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 36px;
+    position: relative;
+    z-index: 2;
+    margin-top: 0;
+  }
+
+  .logo-placeholder:hover { border-color: rgba(255,255,255,0.45); }
+  .logo-placeholder-icon { font-size: 18px; opacity: 0.35; }
+  .logo-placeholder-text {
+    font-size: 8px;
+    letter-spacing: 0.5px;
+    color: rgba(255,255,255,0.25);
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.3;
+  }
+  /* When you have a real logo, replace .logo-placeholder with:
+     <img src="tu-logo.png" alt="Logo" style="width:52px;height:52px;border-radius:16px;object-fit:contain;">
+  */
+ 
+  .app-name-block { }
+  .app-name {
+    font-family: 'Fraunces', serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    letter-spacing: -0.3px;
+    line-height: 1.1;
+  }
+  .app-tagline {
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.5px;
+    margin-top: 2px;
+  }
+ 
+  /* Hero copy */
+  .hero-content { position: relative; z-index: 2; }
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+    opacity: 0;
+    animation: fadeUp 0.6s ease 0.1s forwards;
+  }
+  .hero-headline {
+    font-family: 'Fraunces', serif;
+    font-size: 38px;
+    font-weight: 200;
+    color: white;
+    line-height: 1.1;
+    letter-spacing: -0.8px;
+    margin-bottom: 14px;
+    opacity: 0;
+    animation: fadeUp 0.6s ease 0.2s forwards;
+  }
+  .hero-headline em {
+    font-style: italic;
+    font-weight: 200;
+    color: rgba(255,255,255,0.6);
+  }
+  .hero-sub {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.6;
+    max-width: 280px;
+    opacity: 0;
+    animation: fadeUp 0.6s ease 0.3s forwards;
+  }
+ 
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+ 
+  /* ── DAILY SNAPSHOT ── */
+  .snapshot {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .snapshot-item { text-align: center; flex: 1; }
+  .snapshot-divider { width: 1px; height: 36px; background: var(--border); }
+  .snap-val {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 300;
+    color: var(--ink);
+  }
+  .snap-label { font-size: 10px; text-transform: uppercase; letter-spacing: 0.6px; color: var(--ink-muted); margin-top: 3px; }
+ 
+  /* ── MAIN SECTIONS ── */
+  .sections-wrap { padding: 24px 20px 0; }
+  .sections-title {
+    font-family: 'Fraunces', serif;
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin-bottom: 16px;
+  }
+  .sections-grid { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+ 
+  .section-card {
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    position: relative;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    opacity: 0;
+    animation: fadeUp 0.5s ease forwards;
+  }
+  .section-card:nth-child(1) { animation-delay: 0.1s; }
+  .section-card:nth-child(2) { animation-delay: 0.2s; }
+  .section-card:nth-child(3) { animation-delay: 0.3s; }
+  .section-card:nth-child(4) { animation-delay: 0.4s; }
+  .section-card:active { transform: scale(0.98); }
+ 
+  .card-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 20px;
+    position: relative;
+    z-index: 1;
+  }
+  .card-icon-wrap {
+    width: 56px; height: 56px;
+    border-radius: 18px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 26px;
+    flex-shrink: 0;
+    position: relative;
+  }
+  .card-text { flex: 1; }
+  .card-category {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+  .card-title {
+    font-family: 'Fraunces', serif;
+    font-size: 19px;
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: -0.3px;
+    margin-bottom: 5px;
+  }
+  .card-desc { font-size: 12px; line-height: 1.45; }
+  .card-arrow {
+    font-size: 22px;
+    flex-shrink: 0;
+    opacity: 0.35;
+  }
+  .card-pill {
+    position: absolute;
+    top: 16px; right: 16px;
+    font-size: 10px;
+    font-weight: 500;
+    padding: 3px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+    z-index: 2;
+  }
+ 
+  /* Card: Orden */
+  .card-orden {
+    background: var(--ink);
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+  .card-orden .card-icon-wrap { background: rgba(255,255,255,0.08); }
+  .card-orden .card-category { color: rgba(255,255,255,0.4); }
+  .card-orden .card-title { color: #FDFCFA; }
+  .card-orden .card-desc { color: rgba(255,255,255,0.45); }
+  .card-orden .card-pill { background: var(--gold-light); color: var(--gold-dark); }
+ 
+  /* Card: Físico */
+  .card-fisico {
+    background: var(--white);
+    border: 1px solid var(--border);
+  }
+  .card-fisico .card-icon-wrap { background: var(--green-light); }
+  .card-fisico .card-category { color: var(--green); }
+  .card-fisico .card-title { color: var(--ink); }
+  .card-fisico .card-desc { color: var(--ink-muted); }
+  .card-fisico .card-pill { background: var(--green-light); color: var(--green); }
+ 
+  /* Card: Emocional */
+  .card-emocional {
+    background: var(--white);
+    border: 1px solid var(--border);
+  }
+  .card-emocional .card-icon-wrap { background: var(--violet-light); }
+  .card-emocional .card-category { color: var(--violet); }
+  .card-emocional .card-title { color: var(--ink); }
+  .card-emocional .card-desc { color: var(--ink-muted); }
+  .card-emocional .card-pill { background: var(--violet-light); color: var(--violet); }
+ 
+  /* Card: Sesiones */
+  .card-sesiones {
+    background: var(--gold);
+    border: 1px solid rgba(0,0,0,0.05);
+  }
+  .card-sesiones .card-icon-wrap { background: rgba(255,255,255,0.2); }
+  .card-sesiones .card-category { color: rgba(255,255,255,0.65); }
+  .card-sesiones .card-title { color: white; }
+  .card-sesiones .card-desc { color: rgba(255,255,255,0.65); }
+  .card-sesiones .card-pill { background: rgba(255,255,255,0.25); color: white; }
+ 
+  /* ── QUICK MOOD ── */
+  .quick-mood {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 18px 20px;
+    margin: 0 20px 24px;
+    opacity: 0;
+    animation: fadeUp 0.5s ease 0.5s forwards;
+  }
+  .mood-row-label {
+    font-size: 12px;
+    color: var(--ink-muted);
+    margin-bottom: 14px;
+  }
+  .mood-row-label strong { color: var(--ink); font-weight: 500; }
+  .mood-bubbles { display: flex; justify-content: space-between; }
+  .mood-bubble {
+    display: flex; flex-direction: column; align-items: center;
+    gap: 6px; cursor: pointer;
+    padding: 8px 6px;
+    border-radius: 14px;
+    border: 1px solid transparent;
+    transition: all 0.15s;
+    flex: 1;
+  }
+  .mood-bubble:active { background: var(--cream); }
+  .mood-bubble .mb-emoji { font-size: 24px; }
+  .mood-bubble .mb-label { font-size: 10px; color: var(--ink-muted); letter-spacing: 0.2px; }
+ 
+  /* ── FRASE DEL DÍA ── */
+  .frase-strip {
+    border-left: 3px solid var(--gold);
+    padding: 14px 20px;
+    margin: 0 20px 28px;
+    opacity: 0;
+    animation: fadeUp 0.5s ease 0.6s forwards;
+  }
+  .frase-label {
+    font-size: 10px; letter-spacing: 1.2px; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 7px;
+  }
+  .frase-text {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 17px;
+    font-weight: 200;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .frase-author { font-size: 11px; color: var(--ink-muted); margin-top: 6px; }
+ 
+  /* ── FOOTER ── */
+  .footer {
+    text-align: center;
+    padding: 20px 24px 36px;
+    border-top: 1px solid var(--border);
+  }
+  .footer-logo {
+    font-family: 'Fraunces', serif;
+    font-size: 13px;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--ink-muted);
+    margin-bottom: 4px;
+  }
+  .footer-copy { font-size: 11px; color: var(--border); }

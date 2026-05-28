@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Vida Personal</title>
+  <link rel="stylesheet" href="vida.css">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="top-bar">
+  <a href="index.html" style="
+    width: 34px; height: 34px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    text-decoration: none;
+    flex-shrink: 0;
+  ">←</a>
+  
+  <div class="top-bar-left">
+    <div class="app-icon">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+    </div>
+    <span class="page-title">Mi orden</span>
+  </div>
+  <span class="date-chip">Miércoles, 27 mayo</span>
+</div>
+ 
+<div class="hero-section">
+  <div class="hero-greeting">Buen día</div>
+  <div class="hero-name">Camila</div>
+  <div class="hero-sub">Tienes 3 tareas pendientes hoy</div>
+  <div class="progress-row">
+    <div class="progress-pill">
+      <div class="progress-pill-label">Tareas</div>
+      <div class="progress-pill-val">5/8</div>
+      <div class="progress-pill-sub">completadas</div>
+      <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:62%"></div></div>
+    </div>
+    <div class="progress-pill">
+      <div class="progress-pill-label">Metas</div>
+      <div class="progress-pill-val">2/4</div>
+      <div class="progress-pill-sub">en progreso</div>
+      <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:50%"></div></div>
+    </div>
+    <div class="progress-pill">
+      <div class="progress-pill-label">Racha</div>
+      <div class="progress-pill-val">12</div>
+      <div class="progress-pill-sub">días</div>
+      <div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:80%"></div></div>
+    </div>
+  </div>
+</div>
+ 
+<div class="section">
+  <div class="section-header">
+    <span class="section-title">Agenda de hoy</span>
+    <a class="section-action">+ agregar</a>
+  </div>
+  <div class="calendar-strip">
+    <div class="cal-header">
+      <span class="cal-month">Mayo 2025</span>
+      <div class="cal-nav">
+        <button class="cal-btn">‹</button>
+        <button class="cal-btn">›</button>
+      </div>
+    </div>
+    <div class="cal-days">
+      <div class="cal-day"><div class="cal-day-name">LUN</div><div class="cal-day-num">23</div></div>
+      <div class="cal-day"><div class="cal-day-name">MAR</div><div class="cal-day-num">24</div></div>
+      <div class="cal-day has-event"><div class="cal-day-name">MIÉ</div><div class="cal-day-num">25</div></div>
+      <div class="cal-day active"><div class="cal-day-name">JUE</div><div class="cal-day-num">26</div></div>
+      <div class="cal-day has-event"><div class="cal-day-name">VIE</div><div class="cal-day-num">27</div></div>
+      <div class="cal-day"><div class="cal-day-name">SÁB</div><div class="cal-day-num">28</div></div>
+      <div class="cal-day"><div class="cal-day-name">DOM</div><div class="cal-day-num">29</div></div>
+    </div>
+  </div>
+</div>
+ 
+<div class="section">
+  <div class="section-header">
+    <span class="section-title">Tareas prioritarias</span>
+    <a class="section-action">ver todo</a>
+  </div>
+  <div class="task-block">
+    <div class="task-item">
+      <div class="task-check done"></div>
+      <div class="task-content">
+        <div class="task-text done">Revisar extracto bancario del mes</div>
+        <div class="task-meta">
+          <span class="task-tag tag-finance">Finanzas</span>
+          <span class="task-time">Completado · 9:00 am</span>
+        </div>
+      </div>
+      <div class="task-priority prio-high"></div>
+    </div>
+    <div class="task-item">
+      <div class="task-check"></div>
+      <div class="task-content">
+        <div class="task-text">Pagar servicios públicos</div>
+        <div class="task-meta">
+          <span class="task-tag tag-finance">Finanzas</span>
+          <span class="task-time">Vence hoy · 5:00 pm</span>
+        </div>
+      </div>
+      <div class="task-priority prio-high"></div>
+    </div>
+    <div class="task-item">
+      <div class="task-check"></div>
+      <div class="task-content">
+        <div class="task-text">Llamar al médico para reagendar cita</div>
+        <div class="task-meta">
+          <span class="task-tag tag-personal">Personal</span>
+          <span class="task-time">Antes del mediodía</span>
+        </div>
+      </div>
+      <div class="task-priority prio-med"></div>
+    </div>
+    <div class="task-item">
+      <div class="task-check"></div>
+      <div class="task-content">
+        <div class="task-text">Preparar presentación del proyecto Q2</div>
+        <div class="task-meta">
+          <span class="task-tag tag-work">Trabajo</span>
+          <span class="task-time">Mañana · 10:00 am</span>
+        </div>
+      </div>
+      <div class="task-priority prio-low"></div>
+    </div>
+    <div class="task-item">
+      <div class="task-check done"></div>
+      <div class="task-content">
+        <div class="task-text done">Hacer mercado semanal</div>
+        <div class="task-meta">
+          <span class="task-tag tag-home">Hogar</span>
+          <span class="task-time">Completado</span>
+        </div>
+      </div>
+      <div class="task-priority prio-low"></div>
+    </div>
+  </div>
+  <button class="add-task-btn">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+    Agregar tarea nueva
+  </button>
+</div>
+ 
+<div class="section">
+  <div class="section-header">
+    <span class="section-title">Metas personales</span>
+    <a class="section-action">editar</a>
+  </div>
+  <div class="goals-grid">
+    <div class="goal-card">
+      <div class="goal-icon">💰</div>
+      <div class="goal-label">Ahorro mensual</div>
+      <div class="goal-value">$620k</div>
+      <div class="goal-progress"><div class="goal-fill" style="width:62%;background:#C4933F"></div></div>
+      <div class="goal-sub">meta: $1.000.000</div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">📚</div>
+      <div class="goal-label">Lectura</div>
+      <div class="goal-value">3/5</div>
+      <div class="goal-progress"><div class="goal-fill" style="width:60%;background:#5C7A5E"></div></div>
+      <div class="goal-sub">libros este mes</div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">✈️</div>
+      <div class="goal-label">Fondo de viaje</div>
+      <div class="goal-value">$1.2M</div>
+      <div class="goal-progress"><div class="goal-fill" style="width:40%;background:#8B6A4A"></div></div>
+      <div class="goal-sub">meta: $3.000.000</div>
+    </div>
+    <div class="goal-card">
+      <div class="goal-icon">🎯</div>
+      <div class="goal-label">Hábitos activos</div>
+      <div class="goal-value">4/6</div>
+      <div class="goal-progress"><div class="goal-fill" style="width:67%;background:#3730A3"></div></div>
+      <div class="goal-sub">esta semana</div>
+    </div>
+  </div>
+</div>
+ 
+<div class="section">
+  <div class="section-header">
+    <span class="section-title">Notas y apuntes</span>
+    <a class="section-action">nueva nota</a>
+  </div>
+  <div class="notes-block">
+    <div class="note-item">
+      <div class="note-item-title">Reunión con el banco — Hipoteca</div>
+      <div class="note-item-preview">Llevar extractos de los últimos 3 meses, carta laboral y promesa de compraventa…</div>
+      <div class="note-item-date">Ayer · 3:45 pm</div>
+    </div>
+    <div class="note-item">
+      <div class="note-item-title">Ideas para el rediseño del apartamento</div>
+      <div class="note-item-preview">Paleta de colores tierra, muebles de madera clara, plantas en la sala…</div>
+      <div class="note-item-date">Lunes · 8:12 pm</div>
+    </div>
+    <div class="note-item">
+      <div class="note-item-title">Objetivos Q3 — Trabajo</div>
+      <div class="note-item-preview">Lanzar campaña digital, cerrar alianza con agencia Bogotá, capacitación equipo…</div>
+      <div class="note-item-date">24 mayo</div>
+    </div>
+  </div>
+</div>
+ 
+<div class="section">
+  <div class="section-header">
+    <span class="section-title">Sesión de asesoría personal</span>
+  </div>
+  <div class="session-banner">
+    <div class="session-ico">🗓</div>
+    <div class="session-info">
+      <div class="session-label">Próxima disponibilidad</div>
+      <div class="session-title">Consultoría de orden y metas</div>
+      <div class="session-sub">Viernes 30 mayo · 10:00 am — 11:00 am</div>
+    </div>
+    <div class="session-arrow">›</div>
+  </div>
+</div>
+ 
+<nav class="bottom-nav">
+  <a class="nav-item active" href="#">
+    <div class="nav-icon active">✌️</div>
+    <div class="nav-label">Orden</div>
+    <div class="nav-dot"></div>
+  </a>
+  <a class="nav-item" href="fisico.html">
+    <div class="nav-icon">💪</div>
+    <div class="nav-label">Físico</div>
+  </a>
+  <a class="nav-item" href="psico.html">
+    <div class="nav-icon">🧠</div>
+    <div class="nav-label">Emocional</div>
+  </a>
+  <a class="nav-item" href="sesiones.html">
+    <div class="nav-icon">📅</div>
+    <div class="nav-label">Sesiones</div>
+  </a>
+</nav>
+</body>
+</html>
